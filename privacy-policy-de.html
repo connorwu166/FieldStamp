@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FieldStamp Datenschutzerklärung</title>
+  <style>
+    :root { --bg: #f8fafc; --card: #ffffff; --ink: #0f172a; --muted: #475569; --accent: #6d28d9; --border: #e2e8f0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    main { max-width: 780px; margin: 32px auto; padding: 0 20px 48px; }
+    article { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 32px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04); }
+    h1 { margin: 0 0 8px; font-size: 28px; color: var(--ink); }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    .badge { display: inline-block; background: #ede9fe; color: var(--accent); font-weight: 600; font-size: 12px; padding: 3px 10px; border-radius: 999px; margin-right: 6px; margin-bottom: 8px; }
+    h2 { margin-top: 28px; font-size: 18px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <div>
+        <span class="badge">Keine Werbung</span>
+        <span class="badge">Keine Tracking-SDKs</span>
+        <span class="badge">100 % lokale Speicherung</span>
+      </div>
+      <h1>FieldStamp Datenschutzerklärung</h1>
+      <p class="meta">Gültig ab: 19. Dezember 2026 · Paketname: <code>com.connorwu.fieldstamp</code></p>
+
+      <p>
+        <strong>FieldStamp</strong> („die App“) ist eine lokal arbeitende Arbeitskamera für Einsatzdokumentation,
+        Inspektionen und Foto-/Videoaufzeichnungen mit Zeitstempel. Wir betreiben keine Backend-Server, um Ihre
+        personenbezogenen Daten oder Mediendateien zu erfassen, zu speichern oder zu verkaufen.
+      </p>
+
+      <h2>1. Daten, die wir nicht erfassen</h2>
+      <ul>
+        <li>Für die Nutzung von FieldStamp sind weder eine Registrierung noch ein Login, eine Telefonnummer oder eine E-Mail-Adresse erforderlich.</li>
+        <li>Es sind keine Werbe-SDKs, Werbe-IDs (AD_ID), Verhaltensanalysen oder Tracking-Bibliotheken von Drittanbietern enthalten.</li>
+        <li>Ihre Fotos, Videos, PDF-Berichte, handschriftlichen Unterschriften, Firmenlogos und Projektordner bleiben auf Ihrem Gerät, sofern Sie diese nicht ausdrücklich teilen oder Ihren eigenen WebDAV-Server konfigurieren.</li>
+      </ul>
+
+      <h2>2. Berechtigungen &amp; Gerätesensoren</h2>
+      <ul>
+        <li><strong>Kamera</strong> (<code>CAMERA</code>): Erforderlich für Vorschau und Aufnahme von Fotos und Videos mit Stempel.</li>
+        <li><strong>Mikrofon</strong> (<code>RECORD_AUDIO</code>): Wird nur verwendet, wenn Sie Videos mit Ton aufnehmen.</li>
+        <li><strong>Standort im Vordergrund</strong> (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>): Wird ausschließlich bei aktiver App-Nutzung verwendet, um GPS-Koordinaten, Höhe, Genauigkeit und Straßenadresse auf Ihren Medien und optional in JPEG-EXIF-Daten einzubetten. FieldStamp greift niemals im Hintergrund auf Ihren Standort zu.</li>
+        <li><strong>Bewegungs- &amp; Orientierungssensoren</strong>: Werden lokal auf dem Gerät für die Kompasspeilung bei unterstützten Vorlagen verwendet; Sensordaten werden niemals vom Gerät übertragen.</li>
+        <li><strong>Fotos / Medienspeicher</strong>: Wird nur verwendet, wenn Sie Kopien in Ihrer Gerätegalerie speichern oder ein Firmenlogo auswählen.</li>
+      </ul>
+
+      <h2>3. In-App-Käufe, Abonnements &amp; Google Play Billing</h2>
+      <p>
+        Optionale, sich automatisch verlängernde <strong>FieldStamp Pro</strong>-Abonnements sowie der einmalige
+        Dauerlizenz-Kauf werden ausschließlich über <strong>Google Play Billing</strong> abgewickelt.
+      </p>
+      <ul>
+        <li><strong>Keine Speicherung von Zahlungsdaten</strong>: FieldStamp erfasst, empfängt oder speichert niemals Ihre Kreditkartennummer, Bankverbindung oder Rechnungsadresse. Sämtliche Zahlungen, Verlängerungen, Kündigungen und Erstattungen erfolgen direkt über Google Play.</li>
+        <li><strong>Nur Berechtigungsstatus</strong>: Die App fragt über Google Play Billing ausschließlich den Kauf-/Abonnementstatus (aktiv/abgelaufen), die Tarifkennung und das Bestätigungstoken ab und speichert diesen Status lokal zwischen, damit Pro-Funktionen auch offline zuverlässig funktionieren und nach einer Neuinstallation wiederhergestellt werden können.</li>
+        <li>Die Verarbeitung von Abrechnungsdaten durch Google unterliegt der <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a> sowie den Nutzungsbedingungen von Google Play.</li>
+      </ul>
+
+      <h2>4. Netzwerkanfragen</h2>
+      <p>FieldStamp führt nur für die folgenden Funktionen minimale, zweckgebundene Netzwerkanfragen aus:</p>
+      <ul>
+        <li><strong>Zeitsynchronisation</strong>: Fragt öffentliche NTP-Server (<code>time.nist.gov</code>, <code>time.google.com</code>, <code>time.cloudflare.com</code>, <code>us.pool.ntp.org</code>) oder HTTPS-Datums-Header ab, um Aufnahmezeitstempel zu verifizieren. Es werden keine personenbezogenen Kennungen gesendet.</li>
+        <li><strong>Adressauflösung</strong>: Nutzt den System-Geocoder von Android und den Fused Location Provider von Google Play Services, um Koordinaten kurzzeitig für den Stempel in Straßenadressen und nahegelegene Orte umzuwandeln; Koordinaten werden niemals an einen FieldStamp-Server gesendet.</li>
+        <li><strong>Google Play Billing</strong>: Kommuniziert mit Google Play, um lokalisierte Preise abzurufen, Käufe abzuwickeln, Transaktionen zu bestätigen und Käufe wiederherzustellen.</li>
+        <li><strong>Optionales privates WebDAV-Backup</strong>: Wenn Sie manuell Ihre eigene WebDAV-Server-URL (z. B. Nextcloud oder Synology NAS) und Zugangsdaten eintragen, verbindet sich FieldStamp direkt mit Ihrem Server. Zugangsdaten werden lokal auf Ihrem Gerät gespeichert.</li>
+      </ul>
+
+      <h2>5. EXIF-Metadaten &amp; geteilte Dateien</h2>
+      <p>
+        Wenn <em>Foto-EXIF-Metadaten schreiben</em> in den Einstellungen aktiviert ist, bettet FieldStamp Zeitstempel,
+        Zeitzonenversatz, GPS-Koordinaten, Höhe und Aufnahme-ID (<code>FS-...</code>) vor der Berechnung des
+        SHA-256-Prüfwerts in lokale JPEG-Dateien ein. Wenn Sie Fotos, PDFs oder ZIP-Archive mit anderen teilen,
+        sind diese Metadaten in der exportierten Datei enthalten. Sie können das Schreiben von EXIF-Daten jederzeit
+        in den Einstellungen deaktivieren.
+      </p>
+
+      <h2>6. Speicherdauer, Löschung &amp; Datenschutzrechte</h2>
+      <p>
+        Alle Medien und Einträge werden lokal auf Ihrem Gerät gespeichert. Durch das Löschen eines Eintrags in
+        FieldStamp wird die App-interne Kopie sofort entfernt, und durch die Deinstallation der App werden sämtliche
+        App-internen Daten gelöscht. Kopien in Ihrer Gerätegalerie oder auf Ihrem persönlichen WebDAV-Server bleiben
+        unter Ihrer direkten Kontrolle. FieldStamp verkauft oder teilt keine personenbezogenen Daten (einschließlich
+        im Sinne der DSGVO, des kalifornischen CCPA/CPRA sowie weiterer Datenschutzgesetze).
+      </p>
+
+      <h2>7. Schutz von Kindern</h2>
+      <p>
+        FieldStamp ist ein professionelles Dokumentationswerkzeug für Personen ab 18 Jahren. Es richtet sich nicht
+        an Kinder unter 13 Jahren, und wir erfassen wissentlich keine personenbezogenen Daten von Kindern.
+      </p>
+
+      <h2>8. Kontakt</h2>
+      <p>
+        Bei Fragen zu dieser Datenschutzerklärung oder zu unseren Datenschutzpraktiken erreichen Sie uns unter:
+        <a href="mailto:connorwu166@gmail.com">connorwu166@gmail.com</a>.
+      </p>
+
+      <footer>
+        <span>&copy; 2026 FieldStamp. Alle Medien verbleiben lokal im Eigentum der Nutzenden.</span>
+        <a href="./terms-de.html">Nutzungsbedingungen</a>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
